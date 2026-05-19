@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="gameOverOverlay" class="overlay">
+      <div class="card">
+        <h1>Você perdeu</h1>
+        <div class="stats">
+          <div class="stats-item">
+            <img class="card-bomb" src="./img/bomb.png" alt="" />
+            <h2 id="numBombas"></h2>
+          </div>
+          <div class="stats-item">
+            <img class="card-flag" src="./img/flag.png" />
+            <h2 id="nBandeirasCol"></h2>
+          </div>
+          <div>
+            <img src="./img/relogio.png" alt="" />
+            <h2 id="tempoDeJogo"></h2>
+          </div>
+        </div>
+        <button id="restartButton">JOGAR NOVAMENTE</button>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="top-bar">
+        <img src="./img/flag.png" alt="" />
+        <h3 id="qtdBandeiras">0</h3>
+        <img src="./img/relogio.png" alt="" />
+        <h3 id="contador">0</h3>
+      </div>
+      <div class="grid"></div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
